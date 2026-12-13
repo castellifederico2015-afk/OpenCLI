@@ -1,0 +1,22 @@
+/* Vanta Birds hero background (dark blue canvas) */
+.VPHero.vanta-hero {
+  overflow: hidden;
+  padding-bottom: 64px !important;
+  --vp-home-hero-name-color: #8fb4ff;
+  --vp-home-hero-name-background: none;
+}
+.VPHero.vanta-hero .text {
+  color: #fff;
+}
+.VPHero.vanta-hero .tagline {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Keep the nav readable above the animated hero */
+@media (min-width: 960px) {
+  .VPNavBar.home.top,
+  .VPNavBar.home.top .content-body,
+  .VPNavBar.home.top .divider-line {
+    background-color: var(--vp-nav-bg-color);
+  }
+}
